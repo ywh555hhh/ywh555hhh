@@ -1,3 +1,18 @@
+<p align="center">
+  <img src="./profile.webp" width="100%" alt="Wayne · MSc in AI at CityU · Exploring Harness, Infra and Model. Steam friend code 797682860 · WeChat Happymettermost · QQ 1916647616.">
+</p>
+
+<h3 align="center">Timeline</h3>
+
+<p align="center">
+  <samp>Sep 2022 – Jun 2026</samp> &nbsp;·&nbsp; <strong>NCU</strong><br>
+  <samp>Sep 2023 – Jun 2026</samp> &nbsp;·&nbsp; <strong>goodlab</strong><br>
+  <samp>Jan 2026 – Mar 2026</samp> &nbsp;·&nbsp; <strong>Baidu PaddlePaddle</strong><br>
+  <samp>Sep 2026 – Present</samp> &nbsp;·&nbsp; <strong>CityU</strong><br>
+  <samp>Dec 2026 – Present</samp> &nbsp;·&nbsp; <strong>prismshadow</strong>
+</p>
+
+<!-- Previous profile, kept for easy restoration.
 # <img src="https://ywh555hhh.github.io/EmoGdream/stickers/sakiko/sakiko_reach_out.webp" width="40" align="absmiddle"> Hi, I'm Wayne
 
 > **AI Inference Infra** *(in progress)*  |  **Vibe-coding Full-stack**
@@ -66,3 +81,5 @@ shipping small, **tasteful** things on the web:
   </tr>
 </table>
 <br/>
+
+-->

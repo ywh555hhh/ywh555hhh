@@ -2,7 +2,7 @@
 
 The preview branch runs on changes to the renderer or workflow. It uploads a single WebP artifact with read-only repository permissions. It cannot run the publish job. The existing README and Metrics workflows are untouched.
 
-When installed on main the workflow checks every hour at minute 17 UTC. GitHub can delay scheduled runs. The card is a snapshot, and clients can cache it. A manual run is also available on the default branch. Only a changed profile.webp is committed. To display it, embed ![Wayne](./profile.webp) in the profile README.
+On main the workflow checks every hour at minute 17 UTC. GitHub can delay scheduled runs. The card is a snapshot, and clients can cache it. A manual run is also available on the default branch. Only a changed profile.webp is committed. The profile README embeds that file above a manually maintained timeline.
 
 Each run fetches Steam GetRecentlyPlayedGames using the repository secrets STEAM_TOKEN and STEAM_USER_ID (SteamID64 corresponding to the printed friend code). Only positive playtime_2weeks values count. Up to four games are sorted by minutes. Headers refresh from the Steam store with a logo fallback. No local histories, example data or total playtime values enter the render.
 
