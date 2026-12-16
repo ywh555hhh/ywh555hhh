@@ -1,0 +1,2 @@
+playwright>=1.52,<2
+imageio-ffmpeg>=0.6,<1

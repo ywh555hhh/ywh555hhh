@@ -1,0 +1,101 @@
+*{box-sizing:border-box}
+:root{--pink:#e4007f;--ink:#101012;--sub:#4b5563;--muted:#73737d;--line:#ededf0}
+body{margin:0;background:#fff;color:var(--ink);font:500 18px/1.45 Nun,CN,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1040px;margin:auto;padding:42px 46px 46px}
+
+h1,h2,p{margin:0}
+.intro,.heading,.bottom,.contact,.game,.brand,.social,h2{display:flex;align-items:center}
+.intro,.heading,.bottom,.contact{justify-content:space-between}
+.brand{gap:10px;width:fit-content;line-height:1.2}
+.brand svg{width:30px;height:30px}
+.brand strong{font-size:27px;font-weight:1000;letter-spacing:-1.1px}
+.brand span{font-size:17px;font-weight:600;color:var(--muted);margin-left:2px}
+h1{font:900 68px/1.14 CN,sans-serif;letter-spacing:-.012em;margin:29px 0 30px -3px}
+h1 em{font:1000 1.16em/.8 Nun;color:var(--pink);margin-left:.09em;display:inline-block;transform:rotate(9deg)}
+.word{position:relative}
+.word svg{position:absolute;left:1%;width:100%;height:15%;bottom:-3%;color:var(--pink)}
+p{color:var(--sub);font-size:19px;line-height:1.72}
+.text p{letter-spacing:.01em}
+.stickers{width:46.5%;display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:0 3px 0 0}
+.tile,.stamp{aspect-ratio:1;display:grid;align-content:end;justify-items:center}
+.tile{background:#f6f6f8;border-radius:19%;overflow:hidden}
+.tile img{width:94%;display:block}
+.tile.pink{background:#fce7f3}
+.stamp{place-content:center;color:var(--pink)}
+.stamp svg{width:35px;transform:rotate(-9deg)}
+.contact{margin:41px 0 0;padding:24px 26px 24px 0;border-block:1.5px solid var(--line)}
+.contact strong{font-weight:820;font-size:23px;letter-spacing:-.7px}
+.contact strong span{color:var(--pink)}
+.social{gap:14px;line-height:1.28}
+.social>svg{width:34px;height:34px}
+.social b{font-size:16px;color:var(--sub);font-weight:650}
+
+
+.social span{font-size:21px;letter-spacing:.12px;font-weight:760;}
+.likes{margin-top:39px}
+h2{gap:10px;font-size:26px;font-weight:850;letter-spacing:-.7px;line-height:1.36}
+h2 svg{color:var(--pink);width:26px;height:26px;flex:none}
+
+.likes p{margin:7px 0 20px;font-size:18px}
+.likes p span{color:var(--muted)}
+.cast{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}
+.cast img{width:100%;aspect-ratio: .84;display:block;object-fit:cover;border-radius:13px}
+.cast>div{font-size:17px;font-weight:600;text-align:center}
+.cast span{display:block;margin-top:9px}
+.bottom{margin-top:45px;align-items:stretch;gap:48px}
+.games{width:43%}
+.commits{flex:1}
+.bottom .heading{margin-bottom:17px}
+.game{gap:14px;font-size:18px;font-weight:750;line-height:1.17}
+.game img{width:108px;aspect-ratio:460/215;border-radius:8px}
+.game+.game{margin-top:12px}
+.game span{margin-left:auto;color:var(--sub);font-weight:650;font-size:18px}
+.commits p{font-size:17px;color:var(--sub);line-height:1.1}
+.commits strong{font-size:34px;color:var(--ink);font-weight:920;margin-right:3px;letter-spacing:-1.2px}
+.heat{margin-top:14px;width:100%;display:block}
+
+
+body{font-family:Nun,sans-serif}
+main{padding:42px 46px 44px}
+.brand{gap:11px}.brand strong{font-size:30px;letter-spacing:-1.2px}.brand span{font-size:18px}
+.text{width:489px}
+.bio{margin-top:13px;font-size:18px;display:flex;align-items:center;font-weight:680;gap:11px;color:var(--sub)}
+.bio i{width:5px;height:5px;background:var(--pink);border-radius:100%}
+h1{font:1000 58px/1.06 Nun,sans-serif;letter-spacing:-2.8px;margin:28px 0 29px -2px}
+h1 em{font-size:1.06em;margin-left:.07em}
+.word svg{bottom:-5%;width:104%;left:-1%}
+.text p{font-size:19.5px;line-height:1.46;font-weight:560;max-width:454px;letter-spacing:-.15px}
+.stickers{width:436px;gap:12px;margin-right:0;align-self:center}
+.tile img{width:96%}
+.contact{margin-top:36px;padding-block:22px}
+.contact strong{font-weight:940;font-size:26px}
+.social b{display:block;font-size:16px;font-weight:710}.social span{display:block;font-weight:830;font-size:21px}
+.likes{margin-top:34px}.likes p{font-size:18.5px;font-weight:590;margin:5px 0 18px;letter-spacing:-.15px}
+h2{font-size:28px;font-weight:920;letter-spacing:-.9px}
+.cast>div{font-size:18px;font-weight:760}
+.cast span{margin-top:7px}
+.bottom{margin-top:36px}
+.game{font-size:19px}
+.commits p{font-size:18px}
+h1{font-weight:930;font-size:55px;letter-spacing:-2.15px}
+h1 em{margin-left:.10em}
+.stickers{align-self:center}
+.tile img{width:100%}
+
+.bio{font-size:17.5px;letter-spacing:-.35px;gap:10px}.bio span{font-weight:800;color:var(--ink)}
+.text p{font-size:20px}.likes p{font-size:18px;white-space:nowrap;letter-spacing:-.26px}
+.game img{width:81px;height:38px;border-radius:6px}
+.game+.game{margin-top:10px}.game{gap:13px}.games h2 small{margin-left:6px;font-size:17px;letter-spacing:-.2px;color:var(--sub);font-weight:650}
+.games{width:42%}.bottom{gap:55px}.commits{display:flex;flex-direction:column}
+.commits p{margin:2px 0 4px}.commits .heat{margin-top:13px}
+.totals{margin-top:auto;border-top:1.5px solid var(--line);padding-top:14px;font-size:17px;color:var(--sub);display:flex;justify-content:space-between;align-items:baseline;font-weight:640}
+.totals b{font-size:25px;letter-spacing:-.8px;font-weight:930;color:var(--ink);margin-right:3px}
+.game b{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.game span,.game img,.fallback{flex:none}
+.fallback{display:grid;width:81px;height:38px;place-items:center;background:#f3f4f6;border-radius:6px}
+.fallback svg{width:23px}
+
+.cast > div{min-width:0}
+.cast span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.game span{font-variant-numeric:tabular-nums;font-size:17px}
+.games{min-height:237px}
