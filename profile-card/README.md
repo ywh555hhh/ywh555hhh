@@ -15,3 +15,5 @@ Required API errors fail the job before publication. Review workflow logs for th
 Local checks use python -m unittest discover -s profile-card. Live rendering requires gh authentication, Steam environment variables, Python 3.12+, the packages in requirements.txt and Playwright Chromium. Run live.py before render.py.
 
 Credits: ywh555hhh/EmoGdream, AniList, Steam, Simple Icons, Font Awesome and Nunito. Assets retain their respective rights.
+
+The Japanese heading uses a [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic) 900 subset for 私の推し. The SIL Open Font License is included in assets/zen-maru-license.txt.

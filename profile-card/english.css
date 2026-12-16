@@ -99,3 +99,4 @@ h1 em{margin-left:.10em}
 .cast span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .game span{font-variant-numeric:tabular-nums;font-size:17px}
 .games{min-height:237px}
+.likes h2:lang(ja){font-family:ZenMaru,sans-serif;font-weight:900;letter-spacing:0}

@@ -75,7 +75,7 @@ doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="v
 {social('qq','QQ','1916647616')}
 </div>
 <section class="likes">
-<div class="heading"><h2>{heart}My ride-or-dies</h2></div>
+<div class="heading"><h2 lang="ja">{heart}私の推し</h2></div>
 <p>Give me a messy love triangle. I’ll pick a side and suffer. <span>Anime, manga, novels. No galgames.</span></p>
 <div class="cast">{''.join(portrait(*v) for v in people)}</div>
 </section>
@@ -92,6 +92,8 @@ doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="v
 </section></div>
 </main></body></html>'''
 sty='@font-face{font-family:Nun;src:url('+data((assets/'nunito.woff2').read_bytes(),'font/woff2')+');font-weight:200 1000}'+Path('english.css').read_text('utf8')
+oshi_font=data((assets/'zen-maru-oshi.woff2').read_bytes(),'font/woff2')
+sty+=f'@font-face{{font-family:ZenMaru;src:url({oshi_font});font-weight:900}}'
 doc=doc.replace('STYLE',sty)
 file=out/'index.html'
 file.write_text(doc,'utf8')
@@ -100,6 +102,8 @@ with sync_playwright() as p:
     pg=b.new_page(viewport={'width':1040,'height':400},device_scale_factor=1.5)
     pg.goto(file.resolve().as_uri())
     pg.evaluate("document.fonts.ready")
+    assert pg.locator('.likes h2[lang="ja"]').inner_text() == '私の推し'
+    assert pg.evaluate("Array.from(document.fonts).some(f=>f.family==='ZenMaru' && f.status==='loaded')")
     assert pg.locator('a,button').count()==0
     assert pg.evaluate("document.body.scrollWidth===1040 && Array.from(document.images).every(i=>i.complete && i.naturalWidth)")
     assert pg.locator('.games small').inner_text() == 'Last 14 days'
