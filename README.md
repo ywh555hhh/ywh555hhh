@@ -6,10 +6,10 @@
 
 <p align="center">
   <samp>Sep 2022 – Jun 2026</samp> &nbsp;·&nbsp; <a href="https://www.ncu.edu.cn/"><strong>NCU</strong></a><br>
-  <samp>Sep 2023 – Jun 2026</samp> &nbsp;·&nbsp; <a href="https://good.ncu.edu.cn/"><strong>goodlab</strong></a><br>
+  <samp>Sep 2023 – Jun 2026</samp> &nbsp;·&nbsp; <a href="https://good.ncu.edu.cn/"><strong>GOODLab</strong></a><br>
   <samp>Jan 2026 – Mar 2026</samp> &nbsp;·&nbsp; <a href="https://www.paddlepaddle.org.cn/"><strong>Baidu PaddlePaddle</strong></a><br>
   <samp>Sep 2026 – Present</samp> &nbsp;·&nbsp; <a href="https://www.cityu.edu.hk/"><strong>CityU</strong></a><br>
-  <samp>Dec 2026 – Present</samp> &nbsp;·&nbsp; <a href="https://prismshadow.com/"><strong>prismshadow</strong></a>
+  <samp>Dec 2026 – Present</samp> &nbsp;·&nbsp; <a href="https://prismshadow.com/"><strong>PrismShadow</strong></a>
 </p>
 
 <!-- Previous profile, kept for easy restoration.
