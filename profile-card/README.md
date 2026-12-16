@@ -8,7 +8,7 @@ Each run fetches Steam GetRecentlyPlayedGames using the repository secrets STEAM
 
 GitHub GraphQL uses METRICS_TOKEN or the workflow token. The calendar and yearly contribution count follow GitHub. The commit count sums totalCommitContributions over non-overlapping calendar years visible to that token. The account age uses Shanghai calendar days.
 
-The eight AniList favorites keep their positions while in wayneE's collection. Missing entries are filled in collection order. Images and names reload every run. EmoGdream supplies the current sticker catalog. Eight families and one of 4,096 routes rotate by Shanghai date. Text, contact details, the preferred cast order, colors and layout are editorial.
+The card follows the first eight characters in wayneE's AniList favorites, in the exact order returned by AniList. Reordering favorites takes effect on the next successful refresh. Images and names reload every run. EmoGdream supplies the current sticker catalog. Eight families and one of 4,096 routes rotate by Shanghai date. Text, contact details, colors and layout are editorial.
 
 Required API errors fail the job before publication. Review workflow logs for the Steam minute values and fetched item counts. No secrets or raw API responses are included in artifacts.
 

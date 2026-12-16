@@ -11,9 +11,10 @@ from shuffle import choose
 
 ROOT = Path(__file__).resolve().parent
 BUILD = ROOT / "build"
-# Keep the original eight favorites while they remain on Wayne's list.
-PINS = [(120649,35),(203384,28),(188783,28),(67067,26),
-        (312796,35),(302094,20),(302095,32),(257562,28)]
+# Vertical portrait crops only. Order always comes from AniList.
+CROP_Y = {120649:35, 203384:28, 188783:28, 67067:26,
+          312796:35, 302094:20, 302095:32, 257562:28}
+CAST_SIZE = 8
 REPO = "ywh555hhh/EmoGdream"
 
 
@@ -37,27 +38,19 @@ def read(url, payload=None, limit=5_000_000, attempts=3):
 
 
 def favorites():
-    query = """query($page:Int!){User(name:"wayneE"){
-        favourites{characters(page:$page,perPage:50){
-        nodes{id name{first full} image{large}} pageInfo{hasNextPage}}}}}"""
-    nodes = {}
-    for page in range(1,21):
-        raw = read("https://graphql.anilist.co", {"query":query, "variables":{"page":page}})
-        batch = json.loads(raw)["data"]["User"]["favourites"]["characters"]
-        nodes.update((n["id"],n) for n in batch["nodes"])
-        if not batch["pageInfo"]["hasNextPage"]:
-            return nodes
-    raise ValueError("Incomplete AniList response")
+    query = """query($limit:Int!){User(name:"wayneE"){
+        favourites{characters(page:1,perPage:$limit){
+        nodes{id name{first full} image{large}}}}}}"""
+    payload = {"query":query, "variables":{"limit":CAST_SIZE}}
+    response = json.loads(read("https://graphql.anilist.co",payload))
+    if response.get("errors"):
+        raise ValueError("Incomplete AniList response")
+    return response["data"]["User"]["favourites"]["characters"]["nodes"]
 
 
 def select_people(nodes):
-    extra = iter(i for i in nodes if i not in dict(PINS))
-    for key,pos in PINS:
-        if key not in nodes:
-            key,pos = next(extra,None),30
-            if key is None:
-                break
-        yield nodes[key],pos
+    for node in nodes[:CAST_SIZE]:
+        yield node, CROP_Y.get(node["id"],30)
 
 
 def portraits():
@@ -75,7 +68,7 @@ def portraits():
         return key, node["name"]["first"] or node["name"]["full"], pos
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         result = list(pool.map(download, select_people(nodes)))
-    print("AniList favorites:",len(nodes), "portraits:",len(result))
+    print("AniList display order:", [name for _,name,_ in result])
     return result
 
 
